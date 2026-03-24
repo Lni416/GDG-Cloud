@@ -1,0 +1,8 @@
+{
+  "projects": {
+    "default": "your-firebase-project-id",
+    "staging": "haha-2646c"
+  },
+  "targets": {},
+  "etags": {}
+}

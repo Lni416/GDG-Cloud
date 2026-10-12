@@ -27,3 +27,11 @@ pnpm-debug.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# firebase
+.firebase/
+
+# env
+.env
+.env.*
+!.env.example
